@@ -110,8 +110,8 @@ This project runs fully in the browser — **no backend needed**.
 ---
 
 ## 👨‍💻 Author
-**Muhammad Hamza**  
-- Passionate Front-End Developer  
+**Rayyan Waqar*  
+- Passionate Full Stack  Developer  
 - Focused on **clean, interactive UI/UX projects**  
 
 ---
